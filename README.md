@@ -62,3 +62,4 @@ Set the max iteration limit low on day one, around ten, and raise it only when a
 Swe Agent is a third-party tool. GitHub is a trademark of GitHub, Inc. Windows is a trademark of Microsoft Corporation. The interviewer is a fictional composite of practitioner experience, and opinions expressed are illustrative only.
 
 <!-- m:77d521986e -->
+
